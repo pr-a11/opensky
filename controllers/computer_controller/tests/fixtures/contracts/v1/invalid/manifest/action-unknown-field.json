@@ -1,7 +1,0 @@
-{
-  "action": "press",
-  "target": {
-    "ref": "@e1"
-  },
-  "unknown": true
-}

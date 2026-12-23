@@ -1,8 +1,0 @@
-{
-  "action": "hold_key",
-  "duration_ms": 100,
-  "key": "shift",
-  "target": {
-    "focused": true
-  }
-}

@@ -1,6 +1,0 @@
-{
-  "action": "decrement",
-  "target": {
-    "ref": "@e1"
-  }
-}

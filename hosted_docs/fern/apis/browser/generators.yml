@@ -1,3 +1,0 @@
-api:
-  specs:
-    - openapi: ../../../apis/browser.openapi.json

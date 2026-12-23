@@ -1,6 +1,0 @@
-{
-  "exists": true,
-  "selector": "#synthetic",
-  "source": "browser",
-  "type": "dom_exists"
-}

@@ -1,46 +1,16 @@
-# Binaries
-/noca
-/noca-cli
-*.exe
-*.exe~
-*.dll
-*.so
-*.dylib
-
-# Build output
+node_modules/
 dist/
-build/
-
-# Test
-*.test
-*.out
-coverage.txt
-
-# Go
-/vendor/
-
-# IDE
-.idea/
-.vscode/
-*.swp
-*.swo
-.tmp/
-*~
-
-# OS
+vendor/
 .DS_Store
-Thumbs.db
-
-.gocache/
-.cache/
-test-results/
-executables/
-.worktrees/
-*.env
-**/__pycache__
-
-# Local GitHub Actions
-.act.secrets
-.act.vars
-.act.event.json
-.artifacts/
+.env
+.env.*
+*.log
+*.pem
+*.p12
+*.pfx
+*.p8
+*.cer
+*.provisionprofile
+*.key
+coverage/
+preferences.json

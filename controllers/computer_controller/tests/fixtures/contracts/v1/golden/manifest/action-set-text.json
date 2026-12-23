@@ -1,7 +1,0 @@
-{
-  "action": "set_text",
-  "target": {
-    "ref": "@e1"
-  },
-  "text": "synthetic"
-}

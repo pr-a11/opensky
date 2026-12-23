@@ -1,6 +1,0 @@
-node_modules/
-.fern/
-.env
-.env.*
-!.env.example
-build/

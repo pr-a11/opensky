@@ -1,7 +1,0 @@
-{
-  "present": true,
-  "source": "visual",
-  "template_state_id": "state_synthetic",
-  "threshold": 0.5,
-  "type": "template"
-}

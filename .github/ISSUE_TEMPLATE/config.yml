@@ -1,11 +1,17 @@
-# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
-# SPDX-License-Identifier: Apache-2.0
-
-blank_issues_enabled: false
+blank_issues_enabled: true
 contact_links:
-  - name: Security vulnerability
-    url: https://www.nvidia.com/en-us/security/report-vulnerability/
-    about: Report potential security vulnerabilities privately to NVIDIA PSIRT.
-  - name: Usage and support guidance
-    url: https://github.com/NVIDIA/NOCA/blob/main/SUPPORT.md
-    about: Read the support policy before opening an issue.
+  - name: 📣 Thank you, and where I want to take Opensky
+    url: https://github.com/saadkamal/opensky/blob/main/ANNOUNCEMENT.md
+    about: A note from Saad. What we’re focusing on until 31 December 2026, and how you can help.
+  - name: Report a vulnerability privately
+    url: https://github.com/saadkamal/opensky/security/advisories/new
+    about: Send security concerns directly to the maintainer.
+  - name: Ask a setup or usage question
+    url: https://github.com/saadkamal/opensky/discussions/categories/q-a
+    about: Find an answer or ask the community for help.
+  - name: Suggest a translation correction
+    url: https://github.com/saadkamal/opensky/discussions/176
+    about: Share a clearer phrase in your own language or volunteer to review a guide.
+  - name: Roadmap and testing opportunities
+    url: https://github.com/saadkamal/opensky/blob/main/ROADMAP.md
+    about: Find current priorities and an existing issue to help with.
